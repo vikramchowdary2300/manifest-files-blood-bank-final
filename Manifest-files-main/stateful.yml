@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: bloodapp-db
-          image: kommanatejaswini/bloodyapp:dbimage
+          image: vikram2300/bloodbank:bdbimage
 
           ports:
             - containerPort: 3306
