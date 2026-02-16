@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: bloodapp-container
-          image: kommanatejaswini/bloodyapp:appimage
+          image: vikram2300/bloodbank:bappimage
 
           ports:
             - containerPort: 80
